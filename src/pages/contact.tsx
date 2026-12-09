@@ -26,7 +26,7 @@ export default function Contact() {
     {
       icon: Hourglass,
       title: "Office Hours",
-      line1: "Mon To Sat – 09.00–6.00",
+      line1: "Mon To Sat – 09.00am – 8.30pm",
       line2: "Sunday – Close",
     },
   ];

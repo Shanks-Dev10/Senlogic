@@ -14,8 +14,8 @@ export default function OurStory() {
             </span>
 
             <h2 className="text-3xl md:text-4xl lg:text-[46px] lg:leading-[50px] font-bold text-[#232323] mb-6">
-              Excellence in
-              <span className="text-[#173156] ">Weighing & Automation</span>
+              Excellence in 
+              <span className="text-[#173156] "> Weighing & Automation</span>
             </h2>
 
             <p className="text-[15px] md:text-base leading-7 md:leading-8 text-gray-600 mb-8">
@@ -29,7 +29,7 @@ export default function OurStory() {
             </p>
 
             <Link
-              to="/"
+              to="/corporate-profile"
               className="inline-flex items-center gap-3 bg-[#d2151e] hover:bg-[#ad1018] text-white px-7 py-3.5 rounded-md text-sm font-semibold transition-colors duration-300"
             >
               Read More
@@ -73,7 +73,7 @@ export default function OurStory() {
         <div className="max-w-7xl mx-auto px-5 md:px-10 lg:px-12 py-10 md:py-12 flex flex-col md:flex-row justify-between items-center gap-6">
           <div className="text-center md:text-left">
             <h2 className="text-2xl md:text-3xl font-bold text-white leading-tight">
-              Amazing Things Happen to Your Business
+              Amazing things happen to Your Business
             </h2>
 
             <p className="text-white/85 text-sm md:text-base mt-3">
@@ -82,7 +82,7 @@ export default function OurStory() {
           </div>
 
           <Link
-            to="/"
+            to="/contact"
             className="inline-flex items-center justify-center gap-3 bg-white text-[#d2151e] hover:bg-gray-100 px-7 py-3.5 rounded-md text-sm font-semibold whitespace-nowrap transition-colors duration-300"
           >
             Contact Us

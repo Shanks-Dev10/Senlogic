@@ -11,7 +11,7 @@ export default function About() {
             Your Trusted Partner in Weighing Automation 
           </h2>
           <p className="text-[20px] leading-[30px] text-white text-center">
-            Senlogic Automation Private Limited is a professionally managed company specializing in weighing and automation solutions since February 2002
+            Senlogic Automation Private Limited is a professionally managed company specializing in weighing and automation solutions since 2002
           </p>
         </div>
       </div>

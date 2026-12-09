@@ -3,14 +3,22 @@ import { useState } from "react";
 import { ArrowUpRight } from "lucide-react";
 import { Link } from "react-router-dom";
 import { productLists } from "@/data/products";
+import { useSearchParams } from "react-router-dom";
 
 export default function Products() {
   const [hovered, setHovered] = useState<number | null>(null);
+  const [searchParams, setSearchParams] = useSearchParams();
+
+  const activeTab = searchParams.get("category") || "Category-1";
 
   return (
     <section className="">
       <div className="md:max-w-7xl max-w-full mx-auto py-24 px-4  lg:px-12">
         <Tabs
+          value={activeTab}
+          onValueChange={(value) => {
+            setSearchParams({ category: value });
+          }}
           defaultValue="Category-1"
           className="flex flex-col justify-center items-center gap-5"
         >

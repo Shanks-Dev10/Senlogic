@@ -55,7 +55,7 @@ export default function IndustriesWeServe() {
       <div className="max-w-7xl mx-auto py-24 px-4 md:px-10 lg:px-12">
         <div className="max-w-3xl mx-auto text-center mb-12 md:mb-16">
           <h2 className="text-3xl md:text-4xl lg:text-[42px] font-bold text-[#173156] leading-tight">
-            Industries We Serve
+            Industries we serve
           </h2>
 
           <div className="w-16 h-1 bg-[#029549] mx-auto mt-5 rounded-full" />

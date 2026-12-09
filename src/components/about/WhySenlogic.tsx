@@ -1,5 +1,4 @@
 import {
-  ArrowUpRight,
   Factory,
   Settings2,
   Award,
@@ -155,14 +154,14 @@ export default function WhySenlogic() {
                               </h3>
                             </div>
 
-                            <div
+                            {/* <div
                               className="hidden h-9 w-9 shrink-0 items-center justify-center rounded-full border border-[#DDE4E9] transition-all duration-500 group-hover:translate-x-1 sm:flex"
                               style={{
                                 color: reason.color,
                               }}
                             >
                               <ArrowUpRight size={17} />
-                            </div>
+                            </div> */}
                           </div>
 
                           <p className="mt-3 text-[13px] leading-6 text-[#5D6976] sm:text-[14px]">

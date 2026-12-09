@@ -1,4 +1,4 @@
-import { Facebook, Twitter, Linkedin, ArrowRight } from "lucide-react";
+import {  ArrowRight } from "lucide-react";
 import { Link } from "react-router-dom";
 
 import { teamMembers } from "@/data/teamMembers";
@@ -76,7 +76,7 @@ export default function OurTeam() {
                   HOVER CARD
               ================================= */}
 
-              <div className="absolute bottom-0 left-0 w-full translate-y-full bg-[#E7232D] p-6 text-white transition-transform duration-500 ease-in-out group-hover:translate-y-0">
+              <div className="absolute bottom-0 left-0 w-full translate-y-full bg-[#E7232D] p-5 text-white transition-transform duration-500 ease-in-out group-hover:translate-y-0">
 
                 {/* Triangle */}
 
@@ -97,7 +97,7 @@ export default function OurTeam() {
                     SOCIAL ICONS
                 ================================= */}
 
-                <div className="mt-4 flex justify-center gap-3">
+                {/* <div className="mt-4 flex justify-center gap-3">
 
                   <span className="cursor-pointer rounded border border-white p-2 transition hover:bg-white hover:text-[#E7232D]">
                     <Facebook size={14} />
@@ -111,7 +111,7 @@ export default function OurTeam() {
                     <Linkedin size={14} />
                   </span>
 
-                </div>
+                </div> */}
 
 
                 {/* ================================

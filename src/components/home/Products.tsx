@@ -1,6 +1,7 @@
 import Product1 from "@/assets/product1.webp";
 import { Link } from "react-router-dom";
 
+
 export default function Products() {
   const products = [
     {
@@ -8,21 +9,21 @@ export default function Products() {
       description:
         "Reliable railway weighing solutions for accurate wagon measurement, load monitoring, and efficient rail operations.",
       img: Product1,
-      link: "/",
+      link: "/products?category=Category-1",
     },
     {
       title: "On-Board Weighing Systems",
       description:
         "Advanced onboard weighing systems for real-time load measurement, accurate payload monitoring, and efficient equipment operations.",
       img: Product1,
-      link: "/",
+      link: "/products?category=Category-2",
     },
     {
       title: "Industrial Applications",
       description:
         "Reliable industrial weighing and automation solutions for precise measurement, process control, and improved operational efficiency.",
       img: Product1,
-      link: "/",
+      link: "/products?category=Category-3",
     },
   ];
 
@@ -52,7 +53,7 @@ export default function Products() {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
           {products.map((item, index) => (
             <Link
-              to={"#"}
+              to={item.link}
               key={index}
               className="group bg-white rounded-xl overflow-hidden border border-gray-200/80 box-shadow:rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;  transition-all duration-300 flex flex-col"
             >

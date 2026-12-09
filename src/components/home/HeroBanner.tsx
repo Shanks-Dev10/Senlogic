@@ -1,4 +1,5 @@
 import Slider1 from "@/assets/senlogic home page banner.png";
+import { Link } from "react-router-dom";
 
 export default function HeroBanner() {
   return (
@@ -32,19 +33,19 @@ export default function HeroBanner() {
 
               {/* CTA Buttons */}
               <div className="flex flex-wrap items-center justify-center md:justify-start gap-4">
-                <a
-                  href="#core-sectors"
+                <Link
+                  to="/products"
                   className="inline-flex items-center justify-center px-7 py-3.5 rounded-md bg-white text-gray-900 font-semibold hover:bg-gray-100 transition-colors duration-300"
                 >
                   Explore Our Solutions
-                </a>
+                </Link>
 
-                <a
-                  href="#contact"
+                <Link
+                  to="/contact"
                   className="inline-flex items-center justify-center px-7 py-3.5 rounded-md border border-white text-white font-semibold hover:bg-white hover:text-gray-900 transition-colors duration-300"
                 >
                   Contact Us
-                </a>
+                </Link>
               </div>
             </div>
           </div>
